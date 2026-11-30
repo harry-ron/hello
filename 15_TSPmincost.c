@@ -8,7 +8,7 @@ int n, cost[MAX][MAX];
 int dp[1 << MAX][MAX];
 
 int tsp(int mask, int pos) {
-    if(mask == (1 << n) - 1) {
+    if(mask == (1 << n) - 1) { //binary num with n ones, n=4=> 1111 binary 15
         return cost[pos][0];
     }
 
